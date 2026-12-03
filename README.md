@@ -4,7 +4,7 @@ Uma central com dois jogos para duas pessoas jogarem no mesmo teclado, feita em 
 
 Este projeto foi desenvolvido no SENAI, no Curso Técnico em Desenvolvimento de Sistemas (2026), e apresentado no Mundo SENAI.
 
-<!-- IMAGEM: menu principal (docs/imagens/01-menu-principal.png) -->
+<img width="789" height="925" alt="Menu_Principal" src="https://github.com/user-attachments/assets/73639cca-3591-4ace-80f9-a389219df1a3" />
 
 ## Como surgiu
 
@@ -30,15 +30,15 @@ O que tem no jogo:
 - Modo Corrida 3D, com curvas, checkpoints, ciclo de dia e noite e chuva
 - Recorde de distância e tela de fim de jogo
 
-<!-- IMAGEM: menu da Corrida (docs/imagens/03-corrida-menu.png) -->
+<img width="805" height="627" alt="Corrida_Menu" src="https://github.com/user-attachments/assets/58021e6e-2013-4ea7-9a8b-99e16681363a" />
 
-<!-- IMAGEM: corrida 2D em tela dividida (docs/imagens/04-corrida-2d.png) -->
+<img width="802" height="626" alt="Corrida_2D" src="https://github.com/user-attachments/assets/745b80e9-42d4-4d7a-a035-2509d9230f2d" />
 
-<!-- IMAGEM: modo Corrida 3D (docs/imagens/05-corrida-3d.png) -->
+<img width="802" height="627" alt="Corrida_3D" src="https://github.com/user-attachments/assets/edb0f573-16c3-4f27-8a59-9a0e1fb00f8e" />
 
-<!-- IMAGEM: loja de skins (docs/imagens/06-corrida-skins.png) -->
+<img width="801" height="630" alt="Corrida_Skins" src="https://github.com/user-attachments/assets/606e3251-617a-4372-8f38-2031de7c0ee7" />
 
-<!-- IMAGEM: tela de melhorias (docs/imagens/07-corrida-melhorias.png) -->
+<img width="804" height="627" alt="Corrida_Melhorias" src="https://github.com/user-attachments/assets/f264eb3b-2b2c-45ec-96b4-8dbaa8080ecb" />
 
 ### Controles da Corrida
 
@@ -72,11 +72,12 @@ O que tem no jogo:
 | Confusão | 8 Strikecoins | Inverte o controle do oponente |
 | Congelamento | 5 Strikecoins | Diminui a velocidade do jogo para o oponente |
 
-<!-- IMAGEM: menu do Pong (docs/imagens/08-pong-menu.png) -->
+<img width="1919" height="1079" alt="Menu_Pong" src="https://github.com/user-attachments/assets/b5f61093-8482-4b53-8230-5f69569f8c0f" />
 
-<!-- IMAGEM: partida de Pong (docs/imagens/09-pong-partida.png) -->
+<img width="1919" height="1079" alt="Partida_Pong" src="https://github.com/user-attachments/assets/45f6b2c7-93aa-4c10-b267-956eb11b07ac" />
 
-<!-- IMAGEM: tela de habilidades e upgrades (docs/imagens/10-pong-habilidades.png) -->
+
+<img width="1919" height="1079" alt="Melhorias_Pong" src="https://github.com/user-attachments/assets/d136bb5a-a1a6-4cda-8d91-5e06772ca372" />
 
 ### Controles do Pong
 
@@ -99,7 +100,7 @@ O que tem no jogo:
 
 Dentro de qualquer jogo, a tecla Esc volta para o menu.
 
-<!-- IMAGEM: caixa de informações do menu (docs/imagens/02-menu-info.png) -->
+<img width="786" height="929" alt="Info_Menu" src="https://github.com/user-attachments/assets/0847ba01-5d00-4158-82d8-ddce13729873" />
 
 ## Estrutura do projeto
 
